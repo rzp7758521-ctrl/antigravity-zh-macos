@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>appVersion</key>
+	<string>2.34.0</string>
+	<key>architecture</key>
+	<string>arm64</string>
+	<key>candidateAsarSha256</key>
+	<string>14c30db6b03eb8c13c86f283c40e0fdc184b9615a128ec94fbd269174da9d4d9</string>
+	<key>candidateHeaderSha256</key>
+	<string>e2df04eef96efa1fbf171a7c37984735e4d20e29aa60073cbbb4f07b0116fb03</string>
+	<key>changedFiles</key>
+	<array>
+		<string>dist/cablev2.js</string>
+		<string>dist/computer/hud.js</string>
+		<string>dist/computer/hudAgents.js</string>
+		<string>dist/computer/hudState.js</string>
+		<string>dist/computer/overlay.js</string>
+		<string>dist/deviceChooser.js</string>
+		<string>dist/ideInstall/wizardHtml.js</string>
+		<string>dist/ideInstall/wizardPreload.js</string>
+		<string>dist/ipcHandlers.js</string>
+		<string>dist/main.js</string>
+		<string>dist/menu.js</string>
+		<string>dist/preload.js</string>
+		<string>dist/provisionSplash.js</string>
+		<string>dist/remote/disconnectedPage.js</string>
+		<string>dist/remote/remoteManager.js</string>
+		<string>dist/remote/serverArtifacts.js</string>
+		<string>dist/remote/signInCallback.js</string>
+		<string>dist/remote/sshArgs.js</string>
+		<string>dist/remote/sshBridge.js</string>
+		<string>dist/remote/sshConfigHosts.js</string>
+		<string>dist/remote/sshConnection.js</string>
+		<string>dist/remote/sshDestination.js</string>
+		<string>dist/remote/sshErrorText.js</string>
+		<string>dist/remote/sshPrompts.js</string>
+		<string>dist/tray.js</string>
+		<string>dist/updater.js</string>
+		<string>dist/utils.js</string>
+		<string>dist/webauthn.js</string>
+		<string>dist/webviewPopupSecurity.js</string>
+		<string>dist/wsl.js</string>
+	</array>
+	<key>deltaBytes</key>
+	<integer>595109</integer>
+	<key>deltaSha256</key>
+	<string>d8cc45178535d539600757d39a52647615690cff77c781808f57e834c920ce3c</string>
+	<key>originalAsarSha256</key>
+	<string>8934adef0622c9271c92eea950a71848764a66f7b10023ccbd82e54b959adb0e</string>
+	<key>originalExecutableSha256</key>
+	<string>5636c9753a796b6b839b7fbc9e463c697b75861797f8f3b6ce8fd06d216de1d3</string>
+	<key>packageVersion</key>
+	<string>1.0.0</string>
+	<key>platform</key>
+	<string>macOS</string>
+	<key>source</key>
+	<string>https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization/tree/v2.34.0.1</string>
+	<key>sourceCommit</key>
+	<string>a8d419f8e7c4917e7875cfd8e78226acaa66e920</string>
+</dict>
+</plist>
