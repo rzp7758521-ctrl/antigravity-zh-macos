@@ -3,19 +3,16 @@
 <plist version="1.0">
 <dict>
 	<key>appVersion</key>
-	<string>2.34.0</string>
+	<string>2.35.2</string>
 	<key>architecture</key>
 	<string>arm64</string>
 	<key>candidateAsarSha256</key>
-	<string>14c30db6b03eb8c13c86f283c40e0fdc184b9615a128ec94fbd269174da9d4d9</string>
+	<string>0dec816198f92ec71238f564e8d5897b5932c400ba1e52dfcaf40d368ebf45fb</string>
 	<key>candidateHeaderSha256</key>
-	<string>e2df04eef96efa1fbf171a7c37984735e4d20e29aa60073cbbb4f07b0116fb03</string>
+	<string>6f572de9502f4047ddfd4d6efbbe24a2271fc089e1bf39cc955368fcc1b613f4</string>
 	<key>changedFiles</key>
 	<array>
 		<string>dist/cablev2.js</string>
-		<string>dist/computer/hud.js</string>
-		<string>dist/computer/hudAgents.js</string>
-		<string>dist/computer/hudState.js</string>
 		<string>dist/computer/overlay.js</string>
 		<string>dist/deviceChooser.js</string>
 		<string>dist/ideInstall/wizardHtml.js</string>
@@ -44,20 +41,20 @@
 		<string>dist/wsl.js</string>
 	</array>
 	<key>deltaBytes</key>
-	<integer>595109</integer>
+	<integer>604906</integer>
 	<key>deltaSha256</key>
-	<string>d8cc45178535d539600757d39a52647615690cff77c781808f57e834c920ce3c</string>
+	<string>cf46eb81b5ff118233ef51fd052b4353b8ec3f30c14ec426464d2b7f28ad8fb3</string>
 	<key>originalAsarSha256</key>
-	<string>8934adef0622c9271c92eea950a71848764a66f7b10023ccbd82e54b959adb0e</string>
+	<string>e057115571cf5085406d20f2427a5afac272b712ec84332c7157da0113d4b2d0</string>
 	<key>originalExecutableSha256</key>
-	<string>5636c9753a796b6b839b7fbc9e463c697b75861797f8f3b6ce8fd06d216de1d3</string>
+	<string>48d321adf37cc7f93b9b7f8c9592e2d7e16f8519e2aa3e1e7b7290a76a112bbd</string>
 	<key>packageVersion</key>
 	<string>1.0.0</string>
 	<key>platform</key>
 	<string>macOS</string>
 	<key>source</key>
-	<string>https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization/tree/v2.34.0.1</string>
+	<string>https://github.com/antigravity-cn-community/Antigravity-Chinese-Localization/tree/v2.35.2</string>
 	<key>sourceCommit</key>
-	<string>a8d419f8e7c4917e7875cfd8e78226acaa66e920</string>
+	<string>34805a806e8aa368037d0428a735616e21947d13</string>
 </dict>
 </plist>
